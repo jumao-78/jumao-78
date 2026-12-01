@@ -57,7 +57,7 @@ Vue 3 + TypeScript + Three.js + ECharts 构建的航运态势可视化大屏。1
 
 🔗 **[在线演示](https://jumao-78.github.io/)** · 打开即是完整大屏，无需安装
 
-| 屏 A · 全球态势 | 屏 B · 中国区 |
+| 屏 A · 中国区 | 屏 B · 全球 |
 |---|---|
 | ![屏 A](assets/ferry-world-screen-a.jpg) | ![屏 B](assets/ferry-world-screen-b.jpg) |
 
