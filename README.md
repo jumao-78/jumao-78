@@ -115,9 +115,17 @@ Vue 3 + TypeScript + Three.js + ECharts 构建的航运态势可视化大屏。1
 
 ### 🎨 UI 设计作品集
 
-15 页 UI 设计作品展示（界面设计 / 视觉稿 / 方案展示），由演示文稿逐页导出为高清图，另含 **UI 交互录屏演示**。
+4 页 UI 设计作品（1600×900 高清稿，由演示文稿逐页导出），覆盖数据可视化大屏、Web 后台与移动端三类场景；另附约 90 秒的 UI 交互录屏。
 
-👉 **[查看 UI 设计作品集](https://github.com/jumao-78/ui-design-portfolio)** · 🎬 [交互演示视频](https://github.com/jumao-78/ui-design-portfolio/blob/main/videos/ui_demo.mp4) · [第 1 页](https://github.com/jumao-78/ui-design-portfolio/raw/main/pages/01.png) · [第 8 页](https://github.com/jumao-78/ui-design-portfolio/raw/main/pages/08.png)
+👉 **[查看作品集仓库](https://github.com/jumao-78/ui-design-portfolio)** · 🎬 **[交互演示录屏](https://github.com/jumao-78/ui-design-portfolio/blob/main/videos/ui_demo.mp4)**（MP4，可在线播放）
+
+| 换电重卡分析平台 · 全链路数据看板 | 智能辅助运输平台 · 车辆与物流可视化 |
+|---|---|
+| ![换电重卡分析平台](https://raw.githubusercontent.com/jumao-78/ui-design-portfolio/main/pages/04.png) | ![智能辅助运输平台](https://raw.githubusercontent.com/jumao-78/ui-design-portfolio/main/pages/06.png) |
+
+| 电商订单管理后台 | 煤矿工作平台 · 移动端 |
+|---|---|
+| ![电商订单管理后台](https://raw.githubusercontent.com/jumao-78/ui-design-portfolio/main/pages/09.png) | ![煤矿工作平台](https://raw.githubusercontent.com/jumao-78/ui-design-portfolio/main/pages/12.png) |
 
 ---
 
